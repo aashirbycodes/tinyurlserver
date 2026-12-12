@@ -1,0 +1,32 @@
+{
+  "name": "tinyurlserver",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/aashirbycodes/tinyurlserver#readme",
+  "bugs": {
+    "url": "https://github.com/aashirbycodes/tinyurlserver/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aashirbycodes/tinyurlserver.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.2",
+    "nanoid": "^6.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
