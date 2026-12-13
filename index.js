@@ -17,5 +17,5 @@ ConnectMongoDB();
 app.use("/", URLRoute);
 
 app.listen(5050, () => {
-    console.log("Server is running on port 5050");
+    console.log("Server is running on port ${PORT}");
 });
